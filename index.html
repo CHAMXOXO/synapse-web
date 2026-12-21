@@ -520,7 +520,7 @@
     <div class="footer-right">
       <div class="footer-links">
         <a href="https://github.com/Synapse-Neural-Core/Synapse-Distribution/releases">Releases</a>
-        <a href="mailto:synapsecindy@gmail.com">Contact</a>
+        <a href="mailto:synapse-neural-core@protonmail.com">Contact</a>
         <a href="#pricing">Pricing</a>
       </div>
       <div class="footer-copy">Built with 🧠 for students who mean it.</div>
@@ -536,7 +536,7 @@
       <div class="modal-body">
         <div class="modal-tip"><strong>Quick &amp; easy.</strong> Click "Open Email" and we'll pre-fill everything. Reply with your name and country, and you'll have your license key within 24 hours.</div>
         <div class="modal-preview">
-          <div class="modal-preview-row"><span class="modal-preview-label">To:</span><span>synapsecindy@gmail.com</span></div>
+          <div class="modal-preview-row"><span class="modal-preview-label">To:</span><span>synapse-neural-core@protonmail.com</span></div>
           <div class="modal-preview-row"><span class="modal-preview-label">Subject:</span><span id="modal-preview-subject">Synapse Access Request</span></div>
           <div class="modal-preview-row" style="opacity:.5;font-size:.72rem;margin-top:4px;">Body pre-filled with your request ✓</div>
         </div>
@@ -544,7 +544,7 @@
           <button class="modal-btn-primary" id="modal-open-btn" onclick="openEmailClient()">📬 Open Email</button>
           <button class="modal-btn-copy" id="modal-copy-btn" onclick="copyEmail()" title="Copy email address">📋</button>
         </div>
-        <div class="modal-note">💡 If your email client doesn't open, email <a href="mailto:synapsecindy@gmail.com">synapsecindy@gmail.com</a> directly with your chosen plan, name, and country.</div>
+        <div class="modal-note">💡 If your email client doesn't open, email <a href="mailto:synapse-neural-core@protonmail.com">synapse-neural-core@protonmail.com</a> directly with your chosen plan, name, and country.</div>
       </div>
     </div>
   </div>
@@ -591,7 +591,7 @@
       window.closeModal = () => { document.getElementById('contact-modal').classList.remove('open'); document.body.style.overflow = ''; };
       window.handleOverlayClick = e => { if (e.target === document.getElementById('contact-modal')) closeModal(); };
       window.copyEmail = () => {
-        navigator.clipboard.writeText('synapsecindy@gmail.com').then(() => {
+        navigator.clipboard.writeText('synapse-neural-core@protonmail.com').then(() => {
           const btn = document.getElementById('modal-copy-btn');
           btn.textContent = '✓'; btn.classList.add('copied');
           setTimeout(() => { btn.textContent = '📋'; btn.classList.remove('copied'); }, 2000);
